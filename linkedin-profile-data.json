@@ -1,0 +1,380 @@
+{
+  "source": {
+    "platform": "LinkedIn",
+    "profileUrl": "https://www.linkedin.com/in/tarun200999/",
+    "capturedFrom": "The owner's signed-in LinkedIn profile",
+    "snapshotYear": 2026,
+    "scope": "Profile information and the owner's featured media. Private dashboard analytics, messages, and other members' profiles are excluded."
+  },
+  "profile": {
+    "name": "Tarun",
+    "pronouns": "He/Him",
+    "headline": "Software Engineer II | JPMorgan Chase | MSIT'22",
+    "location": "Gurugram, Haryana, India",
+    "specializationProvidedByUser": ".NET Developer",
+    "followersSnapshot": "3,198",
+    "connectionsSnapshot": "500+",
+    "profileLanguage": "English",
+    "publicProfileUrl": "www.linkedin.com/in/tarun200999"
+  },
+  "about": "I am a Software Engineer with 4+ years of experience in backend-focused and full-stack product development, building scalable enterprise applications across fintech, travel, e-commerce, ERP, and EdTech domains. My engineering journey started with a year of hands-on product development where I contributed to multiple client platforms using React.js, Angular, Node.js, MongoDB, API development, and database design - delivering end-to-end solutions ranging from educational products to ERP systems, bidding applications, and online commerce platforms. Currently, I am working with JPMorgan Chase & Co., where over the past 3 years I have progressed from Software Engineer I to Software Engineer II by consistently taking ownership of critical business and technical initiatives. My core work includes designing and developing scalable microservices and APIs; translating business problems into engineering solutions; driving architecture discussions from HLD to LLD; defining testing and release strategies; collaborating across product, QA, and partner engineering teams; and making technical decisions that directly influence platform growth and customer experience. A notable contribution includes delivering critical travel-industry enhancements that improved customer NPS and unlocked 500+ incremental bookings through better booking reliability and feature optimization. I enjoy working on systems that require ownership, scalability, performance optimization, and long-term engineering thinking, and I am particularly interested in senior backend/platform engineering opportunities where I can contribute to high-scale distributed products.",
+  "contact": {
+    "emailProvidedByUser": "mr.tarun.dev@gmail.com",
+    "phoneDisplayProvidedByUser": "9891******",
+    "linkedin": "https://www.linkedin.com/in/tarun200999/",
+    "github": "https://github.com/Tarun200999",
+    "leetcode": "https://leetcode.com/u/tk4977163/"
+  },
+  "languages": [
+    {
+      "language": "English",
+      "proficiency": "Intermediate",
+      "source": "User-provided"
+    },
+    {
+      "language": "Hindi",
+      "proficiency": "Not specified",
+      "source": "Featured resume"
+    }
+  ],
+  "leetcodeProfile": {
+    "displayName": "Tarun",
+    "username": "tk4977163",
+    "profileUrl": "https://leetcode.com/u/tk4977163/",
+    "snapshotDate": "2026-12-22",
+    "totalSolved": 741,
+    "totalProblems": 4152,
+    "solvedByDifficulty": {
+      "easy": {
+        "solved": 377,
+        "total": 982
+      },
+      "medium": {
+        "solved": 341,
+        "total": 2166
+      },
+      "hard": {
+        "solved": 23,
+        "total": 1004
+      }
+    },
+    "acceptanceRate": "66.89%",
+    "contestRating": 1343,
+    "languages": [
+      {
+        "name": "C++",
+        "problemsSolved": 670
+      },
+      {
+        "name": "Python3",
+        "problemsSolved": 81
+      },
+      {
+        "name": "MySQL",
+        "problemsSolved": 23
+      }
+    ],
+    "badge": "50 Days Badge 2022",
+    "note": "Public profile metrics captured on the snapshot date. Counts can change; community views and follower counts were not added to the portfolio."
+  },
+  "experience": [
+    {
+      "company": "JPMorganChase",
+      "logoAsset": "linkedin-profile-assets/jpmorgan-chase-wordmark.png",
+      "positions": [
+        {
+          "title": "Software Engineer II",
+          "dates": "Jan 2025 - Present"
+        },
+        {
+          "title": "Software Engineer",
+          "dates": "Jan 2023 - Jan 2025"
+        },
+        {
+          "title": "Software Trainee",
+          "dates": "Jul 2022 - Jan 2023"
+        }
+      ]
+    },
+    {
+      "company": "triponvo",
+      "title": "Full-stack Developer",
+      "employmentType": "Freelance",
+      "dates": "May 2022 - Jun 2022"
+    },
+    {
+      "company": "Kylo Apps",
+      "positions": [
+        {
+          "title": "Full-stack Developer",
+          "dates": "Jan 2022 - May 2022",
+          "dateValuesBySource": {
+            "LinkedIn experience": "Jan 2022 - May 2022",
+            "Featured resume": "Jan 2022 - Jul 2022"
+          },
+          "descriptionFromFeaturedResume": "Worked on CafeExpress B2B e-commerce backend and backend architecture/APIs for other projects; helped manage team members and resolve bugs. Technologies listed: React.js, Node.js, MongoDB, MySQL, AWS EC2, and AWS S3."
+        },
+        {
+          "title": "Back End Developer",
+          "dates": "Aug 2021 - Dec 2021",
+          "featuredCertificate": "Kylo Backend Developer Certificate"
+        }
+      ]
+    },
+    {
+      "company": "TechoKids",
+      "title": "Back End Developer",
+      "employmentType": "Internship",
+      "dates": "Mar 2021 - Apr 2021",
+      "featuredCertificate": "Techokids Backend Developer Certificate"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Maharaja Surajmal Institute of Technology (MSIT)",
+      "credential": "B.Tech, Information Technology",
+      "dates": "2018 - 2022",
+      "grade": "9.3 CGPA",
+      "sources": ["LinkedIn education page", "Featured resume"]
+    },
+    {
+      "institution": "Summer Fields School",
+      "credential": "Class XII, Science",
+      "completionYear": "2017",
+      "gradeValuesBySource": {
+        "LinkedIn education page": "81%",
+        "Featured resume": "82%",
+        "User-provided portfolio value": "82%"
+      },
+      "status": "Conflicting source values; do not overwrite the existing portfolio value without confirmation."
+    },
+    {
+      "institution": "Ascent Public School",
+      "credential": "Class X",
+      "completionYear": "2015",
+      "gradeValuesBySource": {
+        "LinkedIn education page": "82%",
+        "Featured resume": "8.6 CGPA",
+        "User-provided portfolio value": "81%"
+      },
+      "status": "Conflicting source values; do not overwrite the existing portfolio value without confirmation."
+    }
+  ],
+  "licensesAndCertifications": [
+    {
+      "name": "AWS Certifications",
+      "issuer": "Amazon Web Services (AWS)",
+      "issued": "Sep 2023",
+      "expires": "Sep 2026",
+      "credentialId": "BC1NN28CWMBQ1P9Q",
+      "skillsShown": ["Cloud Applications"]
+    },
+    {
+      "name": "Front End Web UI Frameworks and Tools: Bootstrap 4",
+      "issuer": "Coursera",
+      "issued": "Jul 2020"
+    },
+    {
+      "name": "Web Application development with JavaScript and MongoDB",
+      "issuer": "Coursera",
+      "issued": "Jun 2020"
+    },
+    {
+      "name": "Problem Solving Skill Test",
+      "issuer": "HackerRank",
+      "issued": "Jun 2020"
+    },
+    {
+      "name": "Skill Certification For Python",
+      "issuer": "HackerRank",
+      "issued": "Jun 2020"
+    },
+    {
+      "name": "Introduction to Meteor.js",
+      "issuer": "Coursera",
+      "issued": "Jun 2020"
+    },
+    {
+      "name": "Responsive Web Design",
+      "issuer": "Coursera",
+      "issued": "May 2020"
+    },
+    {
+      "name": "Python for Everybody",
+      "issuer": "Coursera",
+      "issued": "May 2020"
+    },
+    {
+      "name": "Responsive Websites Basics: CODE WITH HTML, CSS AND JAVASCRIPT",
+      "issuer": "Coursera",
+      "issued": "May 2020"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Triponvo | Leading trip conversations platform",
+      "dates": "Nov 2021 - Nov 2022",
+      "description": "Travel itinerary platform for influencers and travellers.",
+      "contributorsShown": ["Prachi", "Satwik"],
+      "associatedWith": "Kylo Apps",
+      "skillsShown": ["React.js", "Amazon Web Services (AWS)", "4+ additional skills"]
+    },
+    {
+      "name": "Image Scrambling",
+      "descriptionFromFeaturedResume": "Research-based image encryption project using a Logistic Chaotic Map, bitwise operations, and XOR. Resume mentions Python, Matplotlib, NumPy, and PIL."
+    },
+    {
+      "name": "Shopping Cart (RESTAPI)",
+      "descriptionFromFeaturedResume": "Backend for a shopping app where sellers can add and list products and users can add products to a cart and update quantities. Technologies listed: Node.js, Express.js, MongoDB, and JWT."
+    },
+    {
+      "name": "Todo app (React.js)"
+    },
+    {
+      "name": "Task Management App"
+    },
+    {
+      "name": "Password Generator"
+    },
+    {
+      "name": "Word Counter"
+    }
+  ],
+  "skills": [
+    "Redux.js",
+    "RabbitMQ",
+    "Kibana",
+    "Amazon QuickSight",
+    "Distributed Systems",
+    "Splunk",
+    ".NET Framework",
+    "AI Prompting",
+    "ASP.NET",
+    "AngularJS",
+    "Web Engineering",
+    "Amazon Web Services (AWS)",
+    "Microservices",
+    "Cloud Applications",
+    "Science",
+    "Information Technology",
+    "ASP.NET Web API",
+    "Angular",
+    "Full-Stack Development",
+    "Data Structures",
+    "C++",
+    "C (Programming Language)",
+    "Programming",
+    "Node.js",
+    "React.js",
+    "MongoDB",
+    "HTML",
+    "Cascading Style Sheets (CSS)",
+    "JavaScript",
+    "Meteor.js",
+    "SQL",
+    "Microsoft Office",
+    "Python (Programming Language)",
+    "MySQL",
+    "Git",
+    "Express.js",
+    "Database Management System (DBMS)",
+    "Back-End Web Development",
+    "NoSQL",
+    "Jest",
+    "Team Management",
+    "Team Building",
+    "Socket.io",
+    "Socket Programming",
+    "Amazon EC2",
+    "Amazon S3"
+  ],
+  "honorsAndAwards": [
+    {
+      "name": "JPMC Annual Award 2026",
+      "issuer": "JPMorganChase",
+      "issued": "Nov 2026",
+      "associatedWith": "JPMorganChase",
+      "description": "Core Value Recognition Heart",
+      "mediaAsset": "linkedin-profile-assets/jpmc-annual-award-event.jpg"
+    },
+    {
+      "name": "JPMC Employee Appreciation",
+      "issued": "Oct 2024",
+      "associatedWith": "JPMorgan Chase & Co.",
+      "description": "Appreciated at the JPMC EAW event for technical and team work, and for fully managing a critical initiative for Chase Travel."
+    }
+  ],
+  "featured": [
+    {
+      "title": "JPMC Annual Award 2k26",
+      "subtitle": "Core Value Recognition Award | Heart",
+      "localAsset": "linkedin-profile-assets/jpmc-annual-award-event.jpg"
+    },
+    {
+      "title": "Idea Hackathon Winner",
+      "subtitle": "Hackathon Winner | JPMC Pune",
+      "localAsset": "linkedin-profile-assets/idea-hackathon-winner.jpg"
+    },
+    {
+      "title": "Tarun - LeetCode Profile",
+      "subtitle": "LeetCode profile link",
+      "url": "https://leetcode.com/u/tk4977163/"
+    },
+    {
+      "title": "Tarun_Resume.pdf",
+      "type": "PDF media item",
+      "localReference": "Profile.pdf",
+      "note": "The LinkedIn preview was parsed, but that exact PDF was not downloaded. Profile.pdf is the existing local resume and may be a different version."
+    }
+  ],
+  "legacyFeaturedResumeNotes": {
+    "source": "Tarun_Resume.pdf featured on LinkedIn; appears older than the current profile",
+    "legacyEmail": "tk4977163@gmail.com",
+    "legacyPhoneDisplay": "9891xxxxxx",
+    "legacyLinkedInUrl": "https://www.linkedin.com/in/tarun-459a68171/",
+    "legacyPortfolioUrl": "https://tarun-c854b.web.app/",
+    "legacyAchievements": ["620+ LeetCode questions", "6-star HackerRank problem solving", "Star Performer of the month at Kylo Apps"],
+    "legacySkillsNotInCurrentLinkedInSkillList": ["Java", "NPM", "Algorithm", "Adaptability", "Hard Working", "Teamwork"],
+    "legacyProject": {
+      "name": "OrganizeTask",
+      "description": "Task-management app described as similar to Google Keep, with collaborators and the ability to send and accept requests.",
+      "technologies": ["Meteor.js", "MongoDB", "JavaScript"],
+      "possibleRelation": "May correspond to the LinkedIn Task Management App project; not confirmed."
+    },
+    "jpmorganChaseExperienceIncluded": false,
+    "status": "Verify before using publicly. User-provided current contact details and current LinkedIn profile take precedence."
+  },
+  "assets": [
+    {
+      "path": "linkedin-profile-assets/profile-photo.png",
+      "description": "Profile portrait; same image previously supplied for the portfolio."
+    },
+    {
+      "path": "linkedin-profile-assets/linkedin-cover.jpg",
+      "description": "Black JPMorgan Chase & Co. cover image from LinkedIn."
+    },
+    {
+      "path": "linkedin-profile-assets/jpmorgan-chase-wordmark.png",
+      "description": "Cropped JPMorgan Chase & Co. wordmark, derived from the LinkedIn cover image."
+    },
+    {
+      "path": "linkedin-profile-assets/jpmc-annual-award-certificate.jpg",
+      "description": "Core Value Recognition HEART annual award certificate supplied earlier."
+    },
+    {
+      "path": "linkedin-profile-assets/jpmc-annual-award-event.jpg",
+      "description": "LinkedIn featured award-event photo."
+    },
+    {
+      "path": "linkedin-profile-assets/idea-hackathon-winner.jpg",
+      "description": "LinkedIn featured hackathon winner artwork; includes other team members."
+    }
+  ],
+  "publicationNotes": [
+    "Keep the user's current email and masked phone from the existing portfolio; the featured resume contains older contact details.",
+    "Education grades conflict across LinkedIn, the featured resume, and values previously supplied by the user. Confirm before changing the portfolio.",
+    "The award-event and hackathon images include other people; check consent and employer rules before publishing them.",
+    "The LinkedIn cover contains JPMorgan Chase branding; check employer/trademark rules before publishing it.",
+    "Follower and connection counts are a snapshot and should not be treated as durable portfolio content."
+  ]
+}
